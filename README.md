@@ -1,6 +1,8 @@
-# Freelancer Contract Review
+# freelancer-contract-review — Freelancer Contract Review & NDA Generator
 
-Read a freelance contract in plain language before you sign it.
+A free, local contract scanner for freelancers — read any client contract in plain language before you sign it, with a verbatim quote for every red flag.
+
+## Quick start — scan, check an NDA, generate one
 
 ```text
 python3 scripts/contract_scan.py scan samples/abusive-contract.md
