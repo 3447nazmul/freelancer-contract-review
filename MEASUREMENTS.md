@@ -1,5 +1,8 @@
 # Measurements — freelancer-contract-review v0.1.0 (sample)
 
+Re-verified 2026-11-17: no dated claims; playbook.yaml unchanged.
+Tests 15/15 green.
+
 All numbers below were measured on 2026-11-11 on this machine
 (Python 3.12, stdlib only). Nothing here is estimated or copied
 from another product's page.
